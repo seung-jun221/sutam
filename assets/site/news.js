@@ -94,6 +94,14 @@
 window.SITE_NEWS = [
 
   {
+    id: 'special-2027-01',
+    date: '2027.01.04~01.29',
+    title: '2027 겨울방학 특강 안내',
+    link: '/special/2027-01',
+    end: '2027-01-29 15:30'   // 마지막 수업이 끝나는 시각. 게시 종료(종료 화면)는 1월에 따로 정한다
+  },
+
+  {
     id: 'seminar-2026-11',
     // date·periodLabel 은 sessions 에서 만든다 (show: true 인 회차)
     title: '11월 설명회',

@@ -422,7 +422,7 @@
   document.addEventListener('click', function (ev) {
     var a = ev.target && ev.target.closest ? ev.target.closest('a[data-go]') : null;
     if (!a || !window.SiteTrack) return;
-    var kind = a.getAttribute('data-go');
+    var kind = a.getAttribute('data-track') || a.getAttribute('data-go');   // data-track 이 있으면 그 이름으로 센다(겨울특강 "카카오톡 채널로 문의" = consult)
     if (kind !== 'reserve' && kind !== 'consult') return;
     window.SiteTrack.click(kind, root.getAttribute('data-page') || '', a.getAttribute('data-pos') || '');
   });
