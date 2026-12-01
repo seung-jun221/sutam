@@ -1628,3 +1628,9 @@ html.sem-on .mn-sem.when-sem { display: block !important; }
   .s-step .s-shape { grid-row: 1; }
   .s-step__body { grid-column: 3; margin-top: 0; padding-top: 2px; }
 }
+
+/* ==========================================================================
+   겨울방학 특강 안내 (/special/2027-01) — 설명회 랜딩(lp-) 부품을 그대로 쓴다
+   ========================================================================== */
+/* 강좌의 강사·수업 방식 칸: 두 칸 격자(.lp-sessions)의 한 줄 전체를 쓴다 */
+.sp-span { grid-column: 1 / -1; }
